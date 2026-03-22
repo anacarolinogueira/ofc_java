@@ -10,7 +10,9 @@ public class ex11 {
         Scanner sc = new Scanner(System.in);
         System.out.println("Digite um numero: ");
         int num = sc.nextInt();
+        r
         for (int i = 0; i <= num; i++) {
+
 
 
         }
