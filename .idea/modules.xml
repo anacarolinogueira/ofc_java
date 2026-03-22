@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/exercicios_aula1/algoritimos_selecao/algoritimos_selecao.iml" filepath="$PROJECT_DIR$/exercicios_aula1/algoritimos_selecao/algoritimos_selecao.iml" />
+      <module fileurl="file://$PROJECT_DIR$/exercicios_aula1/algoritimos_sequenciais/algoritimos_sequenciais.iml" filepath="$PROJECT_DIR$/exercicios_aula1/algoritimos_sequenciais/algoritimos_sequenciais.iml" />
+      <module fileurl="file://$PROJECT_DIR$/exercicios_aula2/exercicios_aula2.iml" filepath="$PROJECT_DIR$/exercicios_aula2/exercicios_aula2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/exercicios_ofc.iml" filepath="$PROJECT_DIR$/.idea/exercicios_ofc.iml" />
+    </modules>
+  </component>
+</project>
