@@ -10,10 +10,14 @@ public class ex11 {
         Scanner sc = new Scanner(System.in);
         System.out.println("Digite um numero: ");
         int num = sc.nextInt();
-        r
-        for (int i = 0; i <= num; i++) {
-
-
+        int contador = 0;
+        for (int i = 1; i <= num; i++) {
+            if(num % i == 0){
+                contador++;
+            }
+        }
+        if (contador == 2){
+            System.out.println(num+" e um numero primo ");
 
         }
     }
